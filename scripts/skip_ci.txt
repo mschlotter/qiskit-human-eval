@@ -17,3 +17,6 @@ qiskitHumanEval/146
 
 # Hardcoded expected value is platform & version sensitive
 qiskitHumanEval/104
+
+# Uses legacy platform and backend
+qiskitHumanEval/122
